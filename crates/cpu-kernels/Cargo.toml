@@ -1,0 +1,7 @@
+[package]
+name = "cpu-kernels"
+version = "0.1.0"
+edition = "2021"
+description = "Zen 5 AVX-512 VNNI/VBMI CPU MoE expert kernels, THP arena, and autonomous zero-copy doorbell pool"
+
+[dependencies]

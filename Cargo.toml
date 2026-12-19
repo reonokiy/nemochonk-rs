@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/strata-core",
+    "crates/cpu-kernels",
+    "crates/gpu-kernels",
+    "crates/engine",
+]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

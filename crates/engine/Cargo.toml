@@ -1,0 +1,18 @@
+[package]
+name = "nemochonk-engine"
+version = "0.1.0"
+edition = "2021"
+description = "High-throughput RDNA4 + Zen 5 AVX-512 inference engine for NemoChonk"
+
+[lib]
+name = "nemochonk_engine"
+path = "src/lib.rs"
+
+[[bin]]
+name = "nemochonk-rs"
+path = "src/main.rs"
+
+[dependencies]
+strata-core = { path = "../strata-core" }
+cpu-kernels = { path = "../cpu-kernels" }
+gpu-kernels = { path = "../gpu-kernels" }

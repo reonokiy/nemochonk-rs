@@ -1,0 +1,8 @@
+[package]
+name = "gpu-kernels"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "gpu_kernels"
+path = "src/lib.rs"

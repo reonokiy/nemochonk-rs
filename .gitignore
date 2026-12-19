@@ -1,0 +1,9 @@
+/target/
+crates/*/Cargo.lock
+__pycache__/
+*.pyc
+bench/*.json
+!bench/ref_tiny/*.json
+bench/check_iter*.py
+bench/diag_iter*.py
+bench/sweep_iter*.py
